@@ -1,77 +1,129 @@
-**Privacy Policy**
+**Privacy Policy — Dual N-Back (듀얼 N-백)**
 
-This privacy policy applies to the Dual N-Back app (hereby referred to as "Application") for mobile devices that was created by wing-tree (hereby referred to as "Service Provider") as an Ad Supported service. This service is intended for use "AS IS".
+[English](#english) · [한국어](#%ED%95%9C%EA%B5%AD%EC%96%B4)
 
-**Information Collection and Use**
+---
 
-The Application collects information when you download and use it. This information may include information such as
+## English
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+This privacy policy applies to the Dual N-Back app (bundle / package `wing.tree.serie.dual.n.back`, including its home screen widget, hereby referred to as "Application") for mobile devices, created by wing-tree (hereby referred to as "Service Provider") as a free, ad-supported service. This service is intended for use "AS IS".
 
-The Application does not gather precise information about the location of your mobile device.
+**Information We Collect**
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+- **Training records.** Your levels, scores, session history, streaks and settings are saved only on your device. The home screen widget reads the same records through a container shared between the app and the widget on your device. The Application has no accounts and does not send your records to any server operated by the Service Provider.
+- **Advertising data.** The Application shows ads served through AppLovin MAX mediation. The ad partners below may collect your device's advertising identifier (IDFA on iOS, Advertising ID on Android), IP address and approximate location derived from it, device model, operating system, language, and ad interaction data to show, measure and personalize ads. On iOS, the advertising identifier is used for tracking only if you allow it in the App Tracking Transparency prompt.
+- **Diagnostics.** Crash and performance data may be collected to keep the Application stable.
+- **Store review.** When you are asked to rate the Application, the review window is provided by the App Store or Google Play. The Service Provider does not receive your review data from it.
 
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+The Application does not collect your name, email, precise location, contacts, photos, microphone or camera data, and does not use Artificial Intelligence (AI) technologies to process your data.
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+**How We Use Information**
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+- To save your training records and settings on your device and show them in the widget.
+- To show ads and measure their performance.
+- To keep the service working, stable and secure.
 
-**Third Party Access**
+The Service Provider does not sell your personal information.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+**Third-Party Services**
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+The Application uses third-party services that have their own privacy policies:
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-*   [Facebook](https://www.facebook.com/about/privacy/update/printable)
+- [Google Play Services](https://policies.google.com/privacy) (Android)
+- [AppLovin MAX and AppLovin ad network](https://www.applovin.com/privacy/) (ad mediation and ads)
+- [Meta Audience Network](https://www.facebook.com/privacy/policy/)
+- [Unity Ads](https://unity.com/legal/privacy-policy)
+- [ironSource](https://www.is.com/privacy-policy/)
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+The Service Provider may also disclose information as required by law, or when they believe in good faith that disclosure is necessary to protect their rights or your safety.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+**Your Choices**
 
-**Opt-Out Rights**
+- On iOS, you can allow or deny tracking in the App Tracking Transparency prompt and change it any time in Settings → Privacy & Security → Tracking.
+- You can reset your advertising ID or limit personalized ads in your device settings (Settings → Google → Ads on Android).
+- You can stop all collection by uninstalling the Application.
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+**Data Retention and Deletion**
 
-**Data Retention Policy**
-
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at wind.orca.pe@gmail.com and they will respond in a reasonable time.
+Your records stay on your device until you uninstall the Application, which deletes them permanently. The Service Provider holds no copy of them. For data collected by the ad partners, please use their privacy policies above.
 
 **Children**
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
-
-The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (wind.orca.pe@gmail.com) so that they will be able to take the necessary actions.
+The Application is not directed at children under 13. The Service Provider does not knowingly collect personal information from children under 13. If you believe a child has provided personal information, please contact [wind.orca.pe@gmail.com](mailto:wind.orca.pe@gmail.com).
 
 **Security**
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+Ad and diagnostic data is sent over encrypted connections. Your training records never leave your device.
 
 **Changes**
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+This policy may be updated from time to time. Changes will be posted on this page.
 
-This privacy policy is effective as of 2025-01-08
-
-**Your Consent**
-
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+This privacy policy is effective as of 2026-12-13.
 
 **Contact Us**
 
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at wind.orca.pe@gmail.com.
+If you have any questions about privacy in the Application, please contact the Service Provider at [wind.orca.pe@gmail.com](mailto:wind.orca.pe@gmail.com).
 
-* * *
+---
 
-This privacy policy page was generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+## 한국어
+
+이 개인정보처리방침은 wing-tree(이하 "서비스 제공자")가 광고 기반 무료 서비스로 제공하는 모바일 앱 Dual N-Back(번들/패키지 `wing.tree.serie.dual.n.back`, 홈 화면 위젯 포함, 이하 "앱")에 적용됩니다. 앱은 "있는 그대로" 제공됩니다.
+
+**수집하는 정보**
+
+- **훈련 기록.** 레벨, 점수, 세션 기록, 연속 기록, 설정은 기기에만 저장됩니다. 홈 화면 위젯은 기기 안에서 앱과 위젯이 함께 쓰는 저장 공간을 통해 같은 기록을 읽습니다. 앱에는 계정이 없으며, 기록을 서비스 제공자의 서버로 보내지 않습니다.
+- **광고 정보.** 앱은 AppLovin MAX 미디에이션을 통해 광고를 보여 줍니다. 아래 광고 파트너는 광고를 보여 주고 측정하고 맞춤화하기 위해 광고 식별자(iOS의 IDFA, Android의 광고 ID), IP 주소와 이를 통해 추정한 대략적인 위치, 기기 모델, 운영체제, 언어, 광고 상호작용 정보를 수집할 수 있습니다. iOS에서는 앱 추적 투명성(ATT) 요청에서 허용한 경우에만 광고 식별자가 추적에 사용됩니다.
+- **진단 정보.** 앱을 안정적으로 유지하기 위해 충돌 및 성능 정보가 수집될 수 있습니다.
+- **스토어 리뷰.** 앱 평가 요청 시 뜨는 리뷰 창은 App Store 또는 Google Play가 제공하며, 서비스 제공자는 그 리뷰 정보를 받지 않습니다.
+
+앱은 이름, 이메일, 정확한 위치, 연락처, 사진, 마이크, 카메라 정보를 수집하지 않으며, 인공지능(AI) 기술로 데이터를 처리하지 않습니다.
+
+**정보 이용 목적**
+
+- 훈련 기록과 설정을 기기에 저장하고 위젯에 표시하기 위해
+- 광고를 보여 주고 성과를 측정하기 위해
+- 서비스를 안정적이고 안전하게 운영하기 위해
+
+서비스 제공자는 개인정보를 판매하지 않습니다.
+
+**제3자 서비스**
+
+앱은 각자의 개인정보처리방침을 따르는 다음 서비스를 사용합니다.
+
+- [Google Play 서비스](https://policies.google.com/privacy) (Android)
+- [AppLovin MAX 및 AppLovin 광고 네트워크](https://www.applovin.com/privacy/) (광고 미디에이션 및 광고)
+- [Meta Audience Network](https://www.facebook.com/privacy/policy/)
+- [Unity Ads](https://unity.com/legal/privacy-policy)
+- [ironSource](https://www.is.com/privacy-policy/)
+
+법령에 따라 요구되거나, 서비스 제공자의 권리나 이용자의 안전을 보호하기 위해 필요하다고 판단될 때 정보를 제공할 수 있습니다.
+
+**이용자의 선택**
+
+- iOS에서는 앱 추적 투명성 요청에서 추적을 허용하거나 거부할 수 있고, 설정 → 개인정보 보호 및 보안 → 추적에서 언제든 바꿀 수 있습니다.
+- 기기 설정(Android: 설정 → Google → 광고)에서 광고 ID를 재설정하거나 맞춤 광고를 제한할 수 있습니다.
+- 앱을 삭제하면 모든 정보 수집이 중단됩니다.
+
+**보관 및 삭제**
+
+기록은 앱을 삭제할 때까지 기기에 남으며, 삭제하면 영구히 지워집니다. 서비스 제공자는 사본을 갖고 있지 않습니다. 광고 파트너가 수집한 정보는 위 각 파트너의 방침을 따릅니다.
+
+**아동**
+
+앱은 만 13세 미만 아동을 대상으로 하지 않으며, 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 아동이 개인정보를 제공했다고 생각되면 [wind.orca.pe@gmail.com](mailto:wind.orca.pe@gmail.com) 으로 연락해 주세요.
+
+**보안**
+
+광고 및 진단 정보는 암호화된 연결로 전송됩니다. 훈련 기록은 기기 밖으로 나가지 않습니다.
+
+**변경**
+
+이 방침은 바뀔 수 있으며, 변경 사항은 이 페이지에 게시합니다.
+
+이 개인정보처리방침은 2026-12-13부터 적용됩니다.
+
+**문의**
+
+개인정보 관련 문의는 [wind.orca.pe@gmail.com](mailto:wind.orca.pe@gmail.com) 으로 연락해 주세요.
