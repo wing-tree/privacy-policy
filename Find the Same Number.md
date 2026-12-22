@@ -1,77 +1,67 @@
 **Privacy Policy**
 
-This privacy policy applies to the Find the Same Number app (hereby referred to as "Application") for mobile devices that was created by wing-tree (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+This privacy policy applies to the Find the Same Number app (the "Application") for Android and iOS, developed and published by **wing-tree** (the "Developer"). The Application is free and supported by advertising. It does not require an account.
 
-**Information Collection and Use**
+**Information stored only on your device**
 
-The Application collects information when you download and use it. This information may include information such as
+* Your game records, scores, daily stamps, saved hints and reminder setting are stored on your device. We do not receive them. If you use your device's backup feature, they may be included in that backup.
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+**Information collected automatically**
 
-The Application does not gather precise information about the location of your mobile device.
+The Application and the third-party services listed below may collect:
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+* **Device information**: device model, operating system version, app version, and language/country setting.
+* **Identifiers**: Advertising ID (on iOS, only if you allow tracking), App Set ID, and Firebase installation ID.
+* **Crash and diagnostic data**: crash logs collected by Firebase Crashlytics.
+* **Advertising data**: ads shown and interactions with ads.
+* **IP address**: our service providers and advertising partners may receive your IP address when the Application communicates with their servers.
 
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+The Application does **not** request location permission and does not collect precise location. Advertising partners may infer an approximate region from your IP address.
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+**How we use information**
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+* To display and measure advertising, including personalized advertising where permitted
+* To find and fix crashes and improve the Application
 
-**Third Party Access**
+**Third-party services**
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+These services collect and process information under their own privacy policies:
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+* [Google Play Services and Google User Messaging Platform](https://policies.google.com/privacy)
+* [Firebase Crashlytics](https://firebase.google.com/support/privacy)
+* [AppLovin](https://www.applovin.com/privacy/) (AppLovin MAX ad mediation)
+* [Unity Ads](https://unity.com/legal/privacy-policy)
+* [ironSource](https://www.is.com/privacy-policy/)
+* [Meta Audience Network](https://www.facebook.com/privacy/policy/)
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
-*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+**Your choices**
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+* **European Economic Area, United Kingdom and Switzerland**: we ask for your consent before showing ads. You can change your choice at any time from "Ad consent settings" at the bottom of the Application's home screen.
+* **Android**: you can delete or reset your Advertising ID in Settings > Privacy > Ads (or Settings > Google > Ads).
+* **iOS**: you can allow or deny tracking in Settings > Privacy & Security > Tracking.
+* **Reminders**: you can turn the daily reminder off in the Application at any time.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+Depending on where you live, you may have the right to access, correct or delete your personal data, or to object to its processing. Contact us at the address below to make a request.
 
-**Opt-Out Rights**
+**Data retention and deletion**
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
-
-**Data Retention Policy**
-
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at wind.orca.pe@gmail.com and they will respond in a reasonable time.
+Uninstalling the Application deletes the records stored on your device and stops further collection. Crash data and advertising data are kept according to the retention policies of the services listed above.
 
 **Children**
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
-
-The Application does not address anyone under the age of 13\. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (wind.orca.pe@gmail.com) so that they will be able to take the necessary actions.
+The Application is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information, contact us and we will delete it.
 
 **Security**
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+The services listed above receive data over encrypted connections. No method of transmission or storage is completely secure.
 
 **Changes**
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+We may update this privacy policy from time to time. Changes are posted on this page with a new effective date.
 
-This privacy policy is effective as of 2024-08-11
+This privacy policy is effective as of 2026-12-22.
 
-**Your Consent**
+**Contact**
 
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
-
-**Contact Us**
-
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at wind.orca.pe@gmail.com.
-
-* * *
-
-This privacy policy page was generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Developer: wing-tree
+Email: wind.orca.pe@gmail.com
