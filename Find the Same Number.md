@@ -27,7 +27,7 @@ The Application does **not** request location permission and does not collect pr
 
 These services collect and process information under their own privacy policies:
 
-* [Google Play Services and Google User Messaging Platform](https://policies.google.com/privacy)
+* [Google Play Services](https://policies.google.com/privacy)
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy)
 * [AppLovin](https://www.applovin.com/privacy/) (AppLovin MAX ad mediation)
 * [Unity Ads](https://unity.com/legal/privacy-policy)
@@ -36,7 +36,7 @@ These services collect and process information under their own privacy policies:
 
 **Your choices**
 
-* **European Economic Area, United Kingdom and Switzerland**: we ask for your consent before showing ads. You can change your choice at any time from "Ad consent settings" at the bottom of the Application's home screen.
+* **European Economic Area, United Kingdom and Switzerland**: we ask for your consent before showing ads. If you decline, no ads are shown and the advertising services listed above are not started. You can change your choice at any time from "Ad consent settings" at the bottom of the Application's home screen.
 * **Android**: you can delete or reset your Advertising ID in Settings > Privacy > Ads (or Settings > Google > Ads).
 * **iOS**: you can allow or deny tracking in Settings > Privacy & Security > Tracking.
 * **Reminders**: you can turn the daily reminder off in the Application at any time.
