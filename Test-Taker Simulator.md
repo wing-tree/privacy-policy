@@ -10,7 +10,11 @@ This privacy policy applies to the Test-Taker Simulator app (package `cloud.gard
 
 **Information We Collect**
 
-* **Game progress.** Your test-taker, the run in progress, endings, events, candy, pets, room items, attendance, missions and settings are saved only on your device. The Application has no account and no server of its own, and the Service Provider does not receive this data.
+* **Game progress.** Your test-taker, the run in progress, endings, events, candy, pets, room items, attendance, missions and settings are saved on your device. The Application has no account and no server of its own, and your save data is not sent to the Service Provider. If you use your device's own backup (Google or iCloud), the save data may be included in it.
+* **Usage data.** Through Google Analytics for Firebase, the Application sends records of how it is used, such as starting or finishing a run, choices, grades and admission results, candy spending, ad rewards, purchase results and sharing, together with an app instance ID, advertising ID where available, device model, operating system, language and an approximate region. A test-taker name you type is not sent.
+* **Crash data.** Firebase Crashlytics collects crash logs, device state and an installation ID when the Application crashes.
+* **Settings from the server.** The Application downloads settings such as exam dates through Firebase Remote Config, which uses an installation ID and basic app and device information.
+* **Purchases.** In-app purchases are processed by Google Play or the App Store. The Application receives only the product and purchase status needed to unlock it. The Service Provider does not receive your card or payment details.
 * **Advertising data.** The Application shows ads, including rewarded ads that you choose to watch and full-screen ads between runs. The ad partners below may collect your device's advertising ID, IP address (and an approximate location derived from it), device model, operating system, language, app and ad interaction data, and crash and diagnostic data to show, measure and protect ads.
 * **Sharing.** When you share a result card, the image is created on your device and sent only to the app you pick in the share sheet.
 
@@ -20,6 +24,8 @@ The Application does not collect your name, email, precise location, contacts, p
 
 * To save your game on your device.
 * To show ads and give you the in-game reward after a rewarded ad is watched.
+* To provide and restore in-app purchases.
+* To understand how the game is played, fix crashes and improve the game.
 * To keep the service working and to prevent ad fraud.
 
 The Service Provider does not sell your personal information.
@@ -29,6 +35,8 @@ The Service Provider does not sell your personal information.
 The Application uses third-party services that have their own privacy policies:
 
 * [Google Play Services](https://policies.google.com/privacy)
+* [Firebase (Google Analytics, Crashlytics, Remote Config)](https://firebase.google.com/support/privacy)
+* [Apple App Store](https://www.apple.com/legal/privacy/)
 * [AppLovin (MAX)](https://www.applovin.com/privacy/)
 * [Unity Ads / ironSource Ads (Unity)](https://unity.com/legal/privacy-policy)
 * [Meta Audience Network](https://www.facebook.com/privacy/policy/)
@@ -45,7 +53,7 @@ The Service Provider may also disclose information as required by law, or when t
 
 **Data Retention and Deletion**
 
-Game data stays on your device until you clear the Application's data or uninstall it, which deletes it completely. The Service Provider keeps no copy. Data collected by ad partners is kept and deleted under their own policies above.
+Save data stays on your device until you clear the Application's data or uninstall it. The Service Provider keeps no copy, and any copy in your device's backup is managed in your Google or Apple account. Usage and crash data is kept in Firebase for the period set there and then deleted. Data collected by ad partners is kept and deleted under their own policies above. For questions or deletion requests, contact wind.orca.pe@gmail.com.
 
 **Children**
 
@@ -53,7 +61,7 @@ The Application is not directed at children under 13. The Service Provider does 
 
 **Security**
 
-Ad partners send data over encrypted connections. Game data never leaves your device.
+Usage, crash and advertising data is sent over encrypted connections.
 
 **Changes**
 
@@ -73,7 +81,11 @@ If you have any questions about privacy in the Application, please contact the S
 
 **수집하는 정보**
 
-* **게임 진행 정보.** 수험생, 진행 중인 1년, 엔딩, 이벤트, 엿, 펫, 방 소품, 출석, 미션, 설정은 기기에만 저장됩니다. 앱에는 계정도 자체 서버도 없으며, 서비스 제공자는 이 정보를 받지 않습니다.
+* **게임 진행 정보.** 수험생, 진행 중인 1년, 엔딩, 이벤트, 엿, 펫, 방 소품, 출석, 미션, 설정은 기기에 저장됩니다. 앱에는 계정도 자체 서버도 없으며, 저장 데이터는 서비스 제공자에게 전송되지 않습니다. 기기의 자체 백업(Google 또는 iCloud)을 쓰면 저장 데이터가 백업에 포함될 수 있습니다.
+* **이용 기록.** 앱은 Firebase용 Google 애널리틱스를 통해 판의 시작과 끝, 선택, 등급과 합격 결과, 엿 사용, 광고 보상, 구매 결과, 공유 같은 이용 기록을 앱 인스턴스 ID, 광고 ID(사용할 수 있는 경우), 기기 모델, 운영체제, 언어, 대략적인 지역과 함께 전송합니다. 직접 입력한 수험생 이름은 전송하지 않습니다.
+* **비정상 종료 정보.** 앱이 비정상 종료되면 Firebase Crashlytics가 오류 기록, 기기 상태, 설치 ID를 수집합니다.
+* **서버 설정.** 앱은 시험 날짜 같은 설정을 Firebase 원격 구성으로 내려받으며, 이때 설치 ID와 기본적인 앱·기기 정보가 사용됩니다.
+* **구매.** 인앱 결제는 Google Play 또는 App Store가 처리합니다. 앱은 상품을 적용하는 데 필요한 상품과 구매 상태만 받으며, 서비스 제공자는 카드 등 결제 수단 정보를 받지 않습니다.
 * **광고 정보.** 앱은 사용자가 직접 선택해서 보는 보상형 광고와 판 사이의 전면 광고를 보여 줍니다. 아래 광고 파트너는 광고를 보여 주고 측정하고 부정 사용을 막기 위해 광고 ID, IP 주소(및 이를 바탕으로 한 대략적인 위치), 기기 모델, 운영체제, 언어, 앱·광고 상호작용 정보, 비정상 종료·진단 정보를 수집할 수 있습니다.
 * **공유.** 결과 카드를 공유하면 이미지는 기기에서 만들어지고, 공유 창에서 고른 앱으로만 보내집니다.
 
@@ -83,6 +95,8 @@ If you have any questions about privacy in the Application, please contact the S
 
 * 게임을 기기에 저장하기 위해
 * 광고를 보여 주고, 보상형 광고를 다 본 뒤 게임 보상을 지급하기 위해
+* 인앱 결제 상품을 제공하고 복원하기 위해
+* 게임이 어떻게 이용되는지 파악하고, 오류를 고치고, 게임을 개선하기 위해
 * 서비스를 안정적으로 운영하고 광고 부정 사용을 막기 위해
 
 서비스 제공자는 개인정보를 판매하지 않습니다.
@@ -92,6 +106,8 @@ If you have any questions about privacy in the Application, please contact the S
 앱은 각자의 개인정보처리방침을 따르는 다음 서비스를 사용합니다.
 
 * [Google Play 서비스](https://policies.google.com/privacy)
+* [Firebase(Google 애널리틱스, Crashlytics, 원격 구성)](https://firebase.google.com/support/privacy)
+* [Apple App Store](https://www.apple.com/legal/privacy/)
 * [AppLovin (MAX)](https://www.applovin.com/privacy/)
 * [Unity Ads / ironSource Ads (Unity)](https://unity.com/legal/privacy-policy)
 * [Meta Audience Network](https://www.facebook.com/privacy/policy/)
@@ -108,7 +124,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 **보관 및 삭제**
 
-게임 정보는 앱 데이터를 지우거나 앱을 삭제할 때까지 기기에 남으며, 그때 완전히 삭제됩니다. 서비스 제공자는 사본을 보관하지 않습니다. 광고 파트너가 수집한 정보는 위 각 파트너의 방침에 따라 보관·삭제됩니다.
+저장 데이터는 앱 데이터를 지우거나 앱을 삭제할 때까지 기기에 남습니다. 서비스 제공자는 사본을 보관하지 않으며, 기기 백업에 포함된 사본은 이용자의 Google 또는 Apple 계정에서 관리됩니다. 이용 기록과 비정상 종료 정보는 Firebase에 설정된 기간 동안 보관된 뒤 삭제됩니다. 광고 파트너가 수집한 정보는 위 각 파트너의 방침에 따라 보관·삭제됩니다. 문의나 삭제 요청은 wind.orca.pe@gmail.com으로 보내 주세요.
 
 **아동**
 
@@ -116,7 +132,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 **보안**
 
-광고 파트너는 암호화된 연결로 데이터를 전송합니다. 게임 정보는 기기 밖으로 나가지 않습니다.
+이용 기록, 비정상 종료 정보, 광고 정보는 암호화된 연결로 전송됩니다.
 
 **변경**
 
@@ -136,7 +152,11 @@ If you have any questions about privacy in the Application, please contact the S
 
 **収集する情報**
 
-* **ゲームの進行データ。** 受験生、進行中の1年、エンディング、イベント、アメ、ペット、部屋の小物、出席、ミッション、設定は端末にのみ保存されます。本アプリにはアカウントも独自のサーバーもなく、サービス提供者はこれらのデータを受け取りません。
+* **ゲームの進行データ。** 受験生、進行中の1年、エンディング、イベント、アメ、ペット、部屋の小物、出席、ミッション、設定は端末に保存されます。本アプリにはアカウントも独自のサーバーもなく、セーブデータはサービス提供者に送信されません。端末のバックアップ機能（Google または iCloud）を利用している場合、セーブデータがバックアップに含まれることがあります。
+* **利用状況データ。** 本アプリは Firebase 向け Google アナリティクスを通じて、プレイの開始と終了、選択、等級と合格結果、アメの使用、広告の報酬、購入結果、共有などの利用記録を、アプリインスタンスID、広告ID（利用可能な場合）、端末モデル、OS、言語、おおよその地域とともに送信します。入力した受験生の名前は送信しません。
+* **クラッシュ情報。** 本アプリがクラッシュすると、Firebase Crashlytics がクラッシュログ、端末の状態、インストールIDを収集します。
+* **サーバーからの設定。** 本アプリは試験日などの設定を Firebase Remote Config で取得し、その際にインストールIDと基本的なアプリ・端末情報が使われます。
+* **購入。** アプリ内購入は Google Play または App Store が処理します。本アプリは商品の適用に必要な商品と購入状態のみを受け取り、サービス提供者はカードなどの支払い情報を受け取りません。
 * **広告に関する情報。** 本アプリは、ユーザーが自ら選んで視聴するリワード広告と、プレイの合間の全画面広告を表示します。下記の広告パートナーは、広告の表示・効果測定・不正防止のために広告ID、IPアドレス（およびそこから推定されるおおよその位置）、端末モデル、OS、言語、アプリと広告の操作情報、クラッシュ・診断情報を収集することがあります。
 * **共有。** 結果カードを共有すると、画像は端末で作成され、共有メニューで選んだアプリにのみ送られます。
 
@@ -146,6 +166,8 @@ If you have any questions about privacy in the Application, please contact the S
 
 * ゲームを端末に保存するため
 * 広告を表示し、リワード広告の視聴後にゲーム内の報酬を付与するため
+* アプリ内購入の商品を提供・復元するため
+* ゲームの利用状況を把握し、不具合を修正し、ゲームを改善するため
 * サービスを安定して運営し、広告の不正利用を防ぐため
 
 サービス提供者は個人情報を販売しません。
@@ -155,6 +177,8 @@ If you have any questions about privacy in the Application, please contact the S
 本アプリは、それぞれのプライバシーポリシーに従う次のサービスを利用します。
 
 * [Google Play サービス](https://policies.google.com/privacy)
+* [Firebase（Google アナリティクス、Crashlytics、Remote Config）](https://firebase.google.com/support/privacy)
+* [Apple App Store](https://www.apple.com/legal/privacy/)
 * [AppLovin (MAX)](https://www.applovin.com/privacy/)
 * [Unity Ads / ironSource Ads (Unity)](https://unity.com/legal/privacy-policy)
 * [Meta Audience Network](https://www.facebook.com/privacy/policy/)
@@ -171,7 +195,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 **保存と削除**
 
-ゲームのデータは、本アプリのデータを消去するかアンインストールするまで端末に残り、その時点で完全に削除されます。サービス提供者はコピーを保管しません。広告パートナーが収集した情報は、上記の各パートナーのポリシーに従って保存・削除されます。
+セーブデータは、本アプリのデータを消去するかアンインストールするまで端末に残ります。サービス提供者はコピーを保管せず、端末のバックアップに含まれるコピーは利用者の Google または Apple アカウントで管理されます。利用状況データとクラッシュ情報は、Firebase で設定された期間保管された後に削除されます。広告パートナーが収集した情報は、上記の各パートナーのポリシーに従って保存・削除されます。お問い合わせや削除のご依頼は wind.orca.pe@gmail.com までお送りください。
 
 **子ども**
 
@@ -179,7 +203,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 **セキュリティ**
 
-広告パートナーは暗号化された通信でデータを送信します。ゲームのデータは端末の外に出ません。
+利用状況データ、クラッシュ情報、広告に関する情報は暗号化された通信で送信されます。
 
 **変更**
 
