@@ -47,7 +47,7 @@ The Service Provider may also disclose information as required by law, or when t
 **Your Choices**
 
 * You can reset your advertising ID or opt out of personalized ads in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads).
-* In the European Economic Area, the United Kingdom and Switzerland, versions after 0.1.23 ask for your consent to personalized ads before any ads are loaded. You can change or withdraw your choice at any time in the Application under Settings → Privacy settings. If you decline, every feature still works and you see non-personalized ads.
+* In the European Economic Area, the United Kingdom and Switzerland, versions after 0.1.23 ask for your consent to personalized ads and to usage data (Google Analytics for Firebase) before any ads are loaded. Usage data is sent only if you consent, and sending stops when you withdraw your consent. You can change or withdraw your choice at any time in the Application under Settings → Privacy settings. If you decline, every feature still works and you see non-personalized ads.
 * Watching rewarded ads is always optional.
 * You can stop all collection by uninstalling the Application.
 
@@ -67,7 +67,7 @@ Usage, crash and advertising data is sent over encrypted connections.
 
 This policy may be updated from time to time. Changes will be posted on this page.
 
-This privacy policy is effective as of 2026-12-25.
+This privacy policy is effective as of 2026-12-26.
 
 **Contact Us**
 
@@ -118,7 +118,7 @@ If you have any questions about privacy in the Application, please contact the S
 **이용자의 선택**
 
 * 기기 설정(설정 → Google → 광고, 또는 설정 → 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다.
-* 유럽경제지역(EEA), 영국, 스위스에서는 0.1.23 다음 버전부터 광고를 불러오기 전에 맞춤 광고 동의를 받습니다. 앱의 설정 → 개인정보 설정에서 언제든 선택을 바꾸거나 동의를 철회할 수 있습니다. 거부해도 모든 기능을 그대로 쓸 수 있으며, 맞춤형이 아닌 광고가 나옵니다.
+* 유럽경제지역(EEA), 영국, 스위스에서는 0.1.23 다음 버전부터 광고를 불러오기 전에 맞춤 광고와 이용 기록(Firebase용 Google 애널리틱스) 수집 동의를 받습니다. 이용 기록은 동의한 경우에만 전송하며, 동의를 철회하면 전송을 멈춥니다. 앱의 설정 → 개인정보 설정에서 언제든 선택을 바꾸거나 동의를 철회할 수 있습니다. 거부해도 모든 기능을 그대로 쓸 수 있으며, 맞춤형이 아닌 광고가 나옵니다.
 * 보상형 광고 시청은 언제나 선택 사항입니다.
 * 앱을 삭제하면 모든 정보 수집이 중단됩니다.
 
@@ -138,7 +138,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 이 방침은 바뀔 수 있으며, 변경 사항은 이 페이지에 게시합니다.
 
-이 개인정보처리방침은 2026-12-25부터 적용됩니다.
+이 개인정보처리방침은 2026-12-26부터 적용됩니다.
 
 **문의**
 
@@ -189,7 +189,7 @@ If you have any questions about privacy in the Application, please contact the S
 **利用者の選択**
 
 * 端末の設定（設定 → Google → 広告、または 設定 → プライバシー → 広告）で広告IDのリセットやパーソナライズ広告のオフができます。
-* 欧州経済領域（EEA）、英国、スイスでは、0.1.23 より後のバージョンで、広告を読み込む前にパーソナライズ広告への同意を確認します。アプリの「設定 → プライバシー設定」でいつでも選択の変更や同意の撤回ができます。拒否してもすべての機能を利用でき、パーソナライズされていない広告が表示されます。
+* 欧州経済領域（EEA）、英国、スイスでは、0.1.23 より後のバージョンで、広告を読み込む前に、パーソナライズ広告と利用状況データ（Firebase 向け Google アナリティクス）の収集への同意を確認します。利用状況データは同意した場合にのみ送信し、同意を撤回すると送信を停止します。アプリの「設定 → プライバシー設定」でいつでも選択の変更や同意の撤回ができます。拒否してもすべての機能を利用でき、パーソナライズされていない広告が表示されます。
 * リワード広告の視聴は常に任意です。
 * 本アプリをアンインストールすると、すべての情報収集が止まります。
 
@@ -209,7 +209,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 本ポリシーは変更されることがあり、変更内容はこのページに掲載します。
 
-本プライバシーポリシーは2026-12-25から適用されます。
+本プライバシーポリシーは2026-12-26から適用されます。
 
 **お問い合わせ**
 
