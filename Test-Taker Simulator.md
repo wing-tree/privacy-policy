@@ -29,16 +29,17 @@ The Service Provider does not sell your personal information.
 The Application uses third-party services that have their own privacy policies:
 
 * [Google Play Services](https://policies.google.com/privacy)
-* [Unity LevelPlay / Unity Ads](https://unity.com/legal/privacy-policy)
-* [AppLovin](https://www.applovin.com/privacy/)
+* [AppLovin (MAX)](https://www.applovin.com/privacy/)
+* [Unity Ads / ironSource Ads (Unity)](https://unity.com/legal/privacy-policy)
 * [Meta Audience Network](https://www.facebook.com/privacy/policy/)
-* Other ad networks mediated through Unity LevelPlay: Amazon Publisher Services, BidMachine, Bigo Ads, Chartboost, Digital Turbine (DT Exchange), HyprMX, InMobi, LINE Ads, Liftoff (Vungle), Mintegral, MobileFuse, Moloco, myTarget, Ogury, Pangle, Smaato, SuperAwesome, Verve and Yandex Ads (AppMetrica)
+* Pangle and Mintegral: only in Android version 0.1.23 and earlier
 
 The Service Provider may also disclose information as required by law, or when they believe in good faith that disclosure is necessary to protect their rights or your safety.
 
 **Your Choices**
 
 * You can reset your advertising ID or opt out of personalized ads in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads).
+* In the European Economic Area, the United Kingdom and Switzerland, versions after 0.1.23 ask for your consent to personalized ads before any ads are loaded. You can change or withdraw your choice at any time in the Application under Settings → Privacy settings. If you decline, every feature still works and you see non-personalized ads.
 * Watching rewarded ads is always optional.
 * You can stop all collection by uninstalling the Application.
 
@@ -58,7 +59,7 @@ Ad partners send data over encrypted connections. Game data never leaves your de
 
 This policy may be updated from time to time. Changes will be posted on this page.
 
-This privacy policy is effective as of 2026-11-03.
+This privacy policy is effective as of 2026-12-25.
 
 **Contact Us**
 
@@ -91,16 +92,17 @@ If you have any questions about privacy in the Application, please contact the S
 앱은 각자의 개인정보처리방침을 따르는 다음 서비스를 사용합니다.
 
 * [Google Play 서비스](https://policies.google.com/privacy)
-* [Unity LevelPlay / Unity Ads](https://unity.com/legal/privacy-policy)
-* [AppLovin](https://www.applovin.com/privacy/)
+* [AppLovin (MAX)](https://www.applovin.com/privacy/)
+* [Unity Ads / ironSource Ads (Unity)](https://unity.com/legal/privacy-policy)
 * [Meta Audience Network](https://www.facebook.com/privacy/policy/)
-* Unity LevelPlay를 통해 연결되는 그 밖의 광고 네트워크: Amazon Publisher Services, BidMachine, Bigo Ads, Chartboost, Digital Turbine(DT Exchange), HyprMX, InMobi, LINE Ads, Liftoff(Vungle), Mintegral, MobileFuse, Moloco, myTarget, Ogury, Pangle, Smaato, SuperAwesome, Verve, Yandex Ads(AppMetrica)
+* Pangle, Mintegral: Android 0.1.23 이하 버전에만 해당
 
 법령에 따라 요구되거나, 서비스 제공자의 권리나 이용자의 안전을 보호하기 위해 필요하다고 판단될 때 정보를 제공할 수 있습니다.
 
 **이용자의 선택**
 
 * 기기 설정(설정 → Google → 광고, 또는 설정 → 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다.
+* 유럽경제지역(EEA), 영국, 스위스에서는 0.1.23 다음 버전부터 광고를 불러오기 전에 맞춤 광고 동의를 받습니다. 앱의 설정 → 개인정보 설정에서 언제든 선택을 바꾸거나 동의를 철회할 수 있습니다. 거부해도 모든 기능을 그대로 쓸 수 있으며, 맞춤형이 아닌 광고가 나옵니다.
 * 보상형 광고 시청은 언제나 선택 사항입니다.
 * 앱을 삭제하면 모든 정보 수집이 중단됩니다.
 
@@ -120,7 +122,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 이 방침은 바뀔 수 있으며, 변경 사항은 이 페이지에 게시합니다.
 
-이 개인정보처리방침은 2026-11-03부터 적용됩니다.
+이 개인정보처리방침은 2026-12-25부터 적용됩니다.
 
 **문의**
 
@@ -153,16 +155,17 @@ If you have any questions about privacy in the Application, please contact the S
 本アプリは、それぞれのプライバシーポリシーに従う次のサービスを利用します。
 
 * [Google Play サービス](https://policies.google.com/privacy)
-* [Unity LevelPlay / Unity Ads](https://unity.com/legal/privacy-policy)
-* [AppLovin](https://www.applovin.com/privacy/)
+* [AppLovin (MAX)](https://www.applovin.com/privacy/)
+* [Unity Ads / ironSource Ads (Unity)](https://unity.com/legal/privacy-policy)
 * [Meta Audience Network](https://www.facebook.com/privacy/policy/)
-* Unity LevelPlay を通じて接続されるその他の広告ネットワーク：Amazon Publisher Services、BidMachine、Bigo Ads、Chartboost、Digital Turbine（DT Exchange）、HyprMX、InMobi、LINE Ads、Liftoff（Vungle）、Mintegral、MobileFuse、Moloco、myTarget、Ogury、Pangle、Smaato、SuperAwesome、Verve、Yandex Ads（AppMetrica）
+* Pangle、Mintegral：Android版 0.1.23 以前のバージョンのみ
 
 法令で求められる場合、またはサービス提供者の権利や利用者の安全を守るために必要と判断した場合に、情報を開示することがあります。
 
 **利用者の選択**
 
 * 端末の設定（設定 → Google → 広告、または 設定 → プライバシー → 広告）で広告IDのリセットやパーソナライズ広告のオフができます。
+* 欧州経済領域（EEA）、英国、スイスでは、0.1.23 より後のバージョンで、広告を読み込む前にパーソナライズ広告への同意を確認します。アプリの「設定 → プライバシー設定」でいつでも選択の変更や同意の撤回ができます。拒否してもすべての機能を利用でき、パーソナライズされていない広告が表示されます。
 * リワード広告の視聴は常に任意です。
 * 本アプリをアンインストールすると、すべての情報収集が止まります。
 
@@ -182,7 +185,7 @@ If you have any questions about privacy in the Application, please contact the S
 
 本ポリシーは変更されることがあり、変更内容はこのページに掲載します。
 
-本プライバシーポリシーは2026-11-03から適用されます。
+本プライバシーポリシーは2026-12-25から適用されます。
 
 **お問い合わせ**
 
