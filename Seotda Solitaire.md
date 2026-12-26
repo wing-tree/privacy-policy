@@ -41,6 +41,7 @@ The Service Provider may also disclose information as required by law, or when t
 **Your Choices**
 
 * You can reset your advertising ID or opt out of personalized ads in your device settings.
+* **Users in the European Economic Area, the United Kingdom and Switzerland:** the Application asks for your consent to personalized ads before any ad partner is started. You can decline, and you can change or withdraw your choice at any time in the Application under Settings → Privacy settings. Declining does not limit any feature; you will only see less personalized ads.
 * Watching rewarded ads and signing in are always optional.
 
 **Data Retention and Deletion**
@@ -59,7 +60,7 @@ Data is sent over encrypted connections.
 
 This policy may be updated from time to time. Changes will be posted on this page.
 
-This privacy policy is effective as of 2026-12-20.
+This privacy policy is effective as of 2026-12-26.
 
 **Contact:** wind.orca.pe@gmail.com
 
@@ -82,12 +83,12 @@ This privacy policy is effective as of 2026-12-20.
 
 **제3자 서비스:** Google Play 서비스, Google Firebase, Apple 로그인, AppLovin MAX, Unity Ads, ironSource, Meta Audience Network (영문 목록의 링크 참고).
 
-**선택권:** 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다. 보상형 광고 시청과 로그인은 언제나 선택입니다.
+**선택권:** 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다. 보상형 광고 시청과 로그인은 언제나 선택입니다. 유럽경제지역(EEA)·영국·스위스 사용자에게는 광고 파트너를 시작하기 전에 맞춤 광고 동의를 묻습니다. 거부할 수 있고, 앱의 설정 → 개인정보 설정에서 언제든 선택을 바꾸거나 철회할 수 있습니다. 거부해도 모든 기능을 그대로 쓸 수 있으며 덜 맞춤화된 광고가 나올 뿐입니다.
 
 **보관과 삭제:** 기기 데이터는 앱 데이터를 지우거나 앱을 삭제하면 사라집니다. 게임 계정·리더보드 기록 등 서버에 저장된 데이터의 삭제는 wind.orca.pe@gmail.com 으로 제목 "섯다 솔리테어 계정 삭제"와 닉네임을 적어 보내 주시면 30일 안에 삭제합니다.
 
 **아동:** 앱은 만 13세 미만 아동을 대상으로 하지 않습니다.
 
-**변경:** 이 방침은 바뀔 수 있으며 이 페이지에 게시합니다. 시행일: 2026-12-20
+**변경:** 이 방침은 바뀔 수 있으며 이 페이지에 게시합니다. 시행일: 2026-12-26
 
 **문의:** wind.orca.pe@gmail.com
